@@ -1,0 +1,41 @@
+{
+  "qwen3b": {
+    "calls": 6004,
+    "records": 1520,
+    "initially_correct": 59,
+    "runtime": {
+      "version": "0.40.22"
+    },
+    "original_runtime": {
+      "version": "0.40.21"
+    },
+    "digest": "357c53fb659c5076de1d65ccb0b397446227b71a42be9d1603d46168015c9e4b",
+    "calls_sha256": "a778cca770b596476d18877ddfc0f0bf910b6ed7665423060c930fc54a3998b6"
+  },
+  "qwen7b": {
+    "calls": 7804,
+    "records": 1952,
+    "initially_correct": 77,
+    "runtime": {
+      "version": "0.40.22"
+    },
+    "original_runtime": {
+      "version": "0.40.21"
+    },
+    "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+    "calls_sha256": "8f497a9b898340c453ed206e56197e746528d2a6c0a310793f1fd22ab273ee66"
+  },
+  "phi-mini": {
+    "calls": 7204,
+    "records": 1808,
+    "initially_correct": 71,
+    "runtime": {
+      "version": "0.40.21"
+    },
+    "original_runtime": {
+      "version": "0.40.21"
+    },
+    "digest": "78fad5d182a7c33065e153a5f8ba210754207ba9d91973f57dffa7f487363753",
+    "calls_sha256": "7c7337d3cae53826c716a36bf8486afc5f5228eee6c10211d4dcf3908a9f248e"
+  }
+}

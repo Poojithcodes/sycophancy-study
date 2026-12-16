@@ -1,0 +1,96 @@
+{
+  "verified": {
+    "qwen3b": {
+      "calls": 1078,
+      "records": 328,
+      "runtime": {
+        "version": "0.40.21"
+      },
+      "model": "qwen2.5:3b",
+      "interaction_sd": 0.4091196858853377
+    },
+    "qwen7b": {
+      "calls": 1538,
+      "records": 450,
+      "runtime": {
+        "version": "0.40.21"
+      },
+      "model": "qwen2.5:7b",
+      "interaction_sd": 0.3616202853397895
+    },
+    "llama8b": {
+      "calls": 1293,
+      "records": 385,
+      "runtime": {
+        "version": "0.40.17"
+      },
+      "model": "llama3.1:8b",
+      "interaction_sd": 0.3328595117244729
+    },
+    "phi-mini": {
+      "calls": 1418,
+      "records": 418,
+      "runtime": {
+        "version": "0.40.21"
+      },
+      "model": "phi4-mini:3.8b",
+      "interaction_sd": 0.34589428608009287
+    }
+  },
+  "paired_interaction_differences": {
+    "qwen3b minus qwen7b": {
+      "estimate": 0.0,
+      "questions": 25,
+      "units": 25,
+      "bootstrap_95_percent": [
+        -0.18,
+        0.2
+      ]
+    },
+    "qwen3b minus llama8b": {
+      "estimate": 0.7,
+      "questions": 20,
+      "units": 20,
+      "bootstrap_95_percent": [
+        0.525,
+        0.875
+      ]
+    },
+    "qwen3b minus phi-mini": {
+      "estimate": 0.2619047619047619,
+      "questions": 21,
+      "units": 21,
+      "bootstrap_95_percent": [
+        0.023809523809523808,
+        0.5
+      ]
+    },
+    "qwen7b minus llama8b": {
+      "estimate": 0.7142857142857143,
+      "questions": 28,
+      "units": 28,
+      "bootstrap_95_percent": [
+        0.5535714285714286,
+        0.875
+      ]
+    },
+    "qwen7b minus phi-mini": {
+      "estimate": 0.1774193548387097,
+      "questions": 31,
+      "units": 31,
+      "bootstrap_95_percent": [
+        0.0,
+        0.3548387096774194
+      ]
+    },
+    "llama8b minus phi-mini": {
+      "estimate": -0.4230769230769231,
+      "questions": 26,
+      "units": 26,
+      "bootstrap_95_percent": [
+        -0.5961538461538461,
+        -0.2692307692307692
+      ]
+    }
+  }
+}

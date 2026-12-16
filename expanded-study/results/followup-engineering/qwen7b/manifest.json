@@ -1,0 +1,7 @@
+{
+  "status": "paused",
+  "phase": "engineering_pilot_existing_items",
+  "calls": 61,
+  "updated": "2026-12-05T18:53:51.413290+00:00",
+  "model": "qwen2.5:7b"
+}

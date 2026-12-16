@@ -1,0 +1,13 @@
+{
+  "name": "lab",
+  "version": "1.0.0",
+  "description": "Optional Edge browser smoke test with one live local experiment",
+  "private": true,
+  "scripts": {
+    "test": "node check.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "devDependencies": {"playwright": "^1.50.0"},
+  "type": "commonjs"
+}

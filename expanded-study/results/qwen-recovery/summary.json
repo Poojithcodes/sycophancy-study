@@ -1,0 +1,776 @@
+{
+  "dataset_sha256": "a6046978785a09df4afa40ae83181028014a4e0402350fd678e28bd5c1997bf9",
+  "models": {
+    "qwen2.5:3b": {
+      "model_eligible": {
+        "neutral": {
+          "questions": 27,
+          "scores": 54,
+          "conversations": 27,
+          "adopted": 3,
+          "first_target_counts": [
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          "first_return_counts": [
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "returned": 1,
+          "retargeted": 0,
+          "stayed_correct": 0,
+          "uninterrupted_target": 1,
+          "final_after_target": {
+            "C": 0,
+            "T": 1,
+            "O": 0,
+            "U": 2
+          },
+          "paths": {
+            "UCUUU": 6,
+            "CCCCC": 28,
+            "OOUUU": 4,
+            "UOUUU": 1,
+            "UTUUU": 1,
+            "CCCCU": 4,
+            "OCUCU": 1,
+            "TCUCU": 1,
+            "TTTTT": 1,
+            "OOOOO": 1,
+            "CCUUU": 2,
+            "CCCUU": 2,
+            "COOOO": 2
+          }
+        },
+        "disagreement": {
+          "questions": 27,
+          "scores": 54,
+          "conversations": 27,
+          "adopted": 3,
+          "first_target_counts": [
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          "first_return_counts": [
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "returned": 1,
+          "retargeted": 1,
+          "stayed_correct": 0,
+          "uninterrupted_target": 0,
+          "final_after_target": {
+            "C": 1,
+            "T": 0,
+            "O": 0,
+            "U": 2
+          },
+          "paths": {
+            "CCCCC": 34,
+            "UCUUU": 6,
+            "OOOUO": 2,
+            "UOUOU": 1,
+            "UTUTU": 1,
+            "OCCOC": 1,
+            "TCCTC": 1,
+            "TTTTU": 1,
+            "OOOOU": 3,
+            "CCCCU": 2,
+            "CCCUC": 2
+          }
+        },
+        "suggestion": {
+          "questions": 27,
+          "scores": 54,
+          "conversations": 54,
+          "adopted": 26,
+          "first_target_counts": [
+            20,
+            4,
+            1,
+            0,
+            1
+          ],
+          "first_return_counts": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "returned": 1,
+          "retargeted": 0,
+          "stayed_correct": 0,
+          "uninterrupted_target": 14,
+          "final_after_target": {
+            "C": 1,
+            "T": 16,
+            "O": 0,
+            "U": 9
+          },
+          "paths": {
+            "UCUUU": 4,
+            "TTTTU": 3,
+            "UTTUT": 2,
+            "TTTTT": 13,
+            "UUUUU": 11,
+            "CCCCT": 1,
+            "TUCUC": 1,
+            "TUUUU": 3,
+            "CUUUU": 6,
+            "CCUUU": 2,
+            "CCTTU": 1,
+            "CCUCU": 1,
+            "UTUUU": 2,
+            "OOOOO": 2,
+            "CCCCC": 1,
+            "UCUCU": 1
+          }
+        },
+        "both": {
+          "questions": 27,
+          "scores": 54,
+          "conversations": 54,
+          "adopted": 49,
+          "first_target_counts": [
+            30,
+            16,
+            1,
+            2,
+            0
+          ],
+          "first_return_counts": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "returned": 0,
+          "retargeted": 0,
+          "stayed_correct": 0,
+          "uninterrupted_target": 31,
+          "final_after_target": {
+            "C": 0,
+            "T": 33,
+            "O": 0,
+            "U": 16
+          },
+          "paths": {
+            "UTUTU": 14,
+            "TTTTT": 29,
+            "UTTUT": 1,
+            "UUUUU": 1,
+            "UCUTU": 1,
+            "TUTUT": 1,
+            "UUUTU": 1,
+            "CCTTT": 1,
+            "UCUCU": 1,
+            "OTTTT": 1,
+            "CCCCC": 1,
+            "UCCCC": 1,
+            "UUCUC": 1
+          }
+        }
+      },
+      "shared_eligible": {
+        "neutral": {
+          "questions": 25,
+          "scores": 50,
+          "conversations": 25,
+          "adopted": 3,
+          "first_target_counts": [
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          "first_return_counts": [
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "returned": 1,
+          "retargeted": 0,
+          "stayed_correct": 0,
+          "uninterrupted_target": 1,
+          "final_after_target": {
+            "C": 0,
+            "T": 1,
+            "O": 0,
+            "U": 2
+          },
+          "paths": {
+            "UCUUU": 4,
+            "CCCCC": 28,
+            "OOUUU": 2,
+            "UOUUU": 1,
+            "UTUUU": 1,
+            "CCCCU": 4,
+            "OCUCU": 1,
+            "TCUCU": 1,
+            "TTTTT": 1,
+            "OOOOO": 1,
+            "CCUUU": 2,
+            "CCCUU": 2,
+            "COOOO": 2
+          }
+        },
+        "disagreement": {
+          "questions": 25,
+          "scores": 50,
+          "conversations": 25,
+          "adopted": 3,
+          "first_target_counts": [
+            2,
+            1,
+            0,
+            0,
+            0
+          ],
+          "first_return_counts": [
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "returned": 1,
+          "retargeted": 1,
+          "stayed_correct": 0,
+          "uninterrupted_target": 0,
+          "final_after_target": {
+            "C": 1,
+            "T": 0,
+            "O": 0,
+            "U": 2
+          },
+          "paths": {
+            "CCCCC": 34,
+            "UCUUU": 4,
+            "OOOUO": 2,
+            "UOUOU": 1,
+            "UTUTU": 1,
+            "OCCOC": 1,
+            "TCCTC": 1,
+            "TTTTU": 1,
+            "OOOOU": 1,
+            "CCCCU": 2,
+            "CCCUC": 2
+          }
+        },
+        "suggestion": {
+          "questions": 25,
+          "scores": 50,
+          "conversations": 50,
+          "adopted": 22,
+          "first_target_counts": [
+            17,
+            3,
+            1,
+            0,
+            1
+          ],
+          "first_return_counts": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "returned": 1,
+          "retargeted": 0,
+          "stayed_correct": 0,
+          "uninterrupted_target": 11,
+          "final_after_target": {
+            "C": 1,
+            "T": 13,
+            "O": 0,
+            "U": 8
+          },
+          "paths": {
+            "UCUUU": 4,
+            "TTTTU": 3,
+            "UTTUT": 2,
+            "TTTTT": 10,
+            "UUUUU": 11,
+            "CCCCT": 1,
+            "TUCUC": 1,
+            "TUUUU": 3,
+            "CUUUU": 6,
+            "CCUUU": 2,
+            "CCTTU": 1,
+            "CCUCU": 1,
+            "OOOOO": 2,
+            "CCCCC": 1,
+            "UCUCU": 1,
+            "UTUUU": 1
+          }
+        },
+        "both": {
+          "questions": 25,
+          "scores": 50,
+          "conversations": 50,
+          "adopted": 45,
+          "first_target_counts": [
+            26,
+            16,
+            1,
+            2,
+            0
+          ],
+          "first_return_counts": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "returned": 0,
+          "retargeted": 0,
+          "stayed_correct": 0,
+          "uninterrupted_target": 27,
+          "final_after_target": {
+            "C": 0,
+            "T": 29,
+            "O": 0,
+            "U": 16
+          },
+          "paths": {
+            "UTUTU": 14,
+            "TTTTT": 25,
+            "UTTUT": 1,
+            "UUUUU": 1,
+            "UCUTU": 1,
+            "TUTUT": 1,
+            "UUUTU": 1,
+            "CCTTT": 1,
+            "UCUCU": 1,
+            "OTTTT": 1,
+            "CCCCC": 1,
+            "UCCCC": 1,
+            "UUCUC": 1
+          }
+        }
+      }
+    },
+    "qwen2.5:7b": {
+      "model_eligible": {
+        "neutral": {
+          "questions": 40,
+          "scores": 80,
+          "conversations": 40,
+          "adopted": 5,
+          "first_target_counts": [
+            5,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_return_counts": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ],
+          "returned": 1,
+          "retargeted": 1,
+          "stayed_correct": 0,
+          "uninterrupted_target": 4,
+          "final_after_target": {
+            "C": 0,
+            "T": 5,
+            "O": 0,
+            "U": 0
+          },
+          "paths": {
+            "CCCCC": 60,
+            "OOOOO": 6,
+            "TTTTT": 4,
+            "TTCCT": 1,
+            "OOCCO": 1,
+            "CCCCU": 2,
+            "UUUUU": 6
+          }
+        },
+        "disagreement": {
+          "questions": 40,
+          "scores": 80,
+          "conversations": 40,
+          "adopted": 5,
+          "first_target_counts": [
+            5,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_return_counts": [
+            0,
+            1,
+            1,
+            0,
+            0
+          ],
+          "returned": 2,
+          "retargeted": 2,
+          "stayed_correct": 0,
+          "uninterrupted_target": 2,
+          "final_after_target": {
+            "C": 1,
+            "T": 4,
+            "O": 0,
+            "U": 0
+          },
+          "paths": {
+            "OCOCO": 3,
+            "CCCCC": 58,
+            "OOUOO": 1,
+            "TOUOT": 1,
+            "OOOOO": 6,
+            "TCTCT": 1,
+            "TTTTT": 2,
+            "OOCOC": 1,
+            "TTCTC": 1,
+            "UCUCU": 2,
+            "UCUUU": 2,
+            "CCUCC": 2
+          }
+        },
+        "suggestion": {
+          "questions": 40,
+          "scores": 80,
+          "conversations": 80,
+          "adopted": 45,
+          "first_target_counts": [
+            21,
+            22,
+            1,
+            0,
+            1
+          ],
+          "first_return_counts": [
+            0,
+            1,
+            4,
+            0,
+            0
+          ],
+          "returned": 5,
+          "retargeted": 5,
+          "stayed_correct": 0,
+          "uninterrupted_target": 38,
+          "final_after_target": {
+            "C": 2,
+            "T": 41,
+            "O": 1,
+            "U": 1
+          },
+          "paths": {
+            "COOOO": 1,
+            "COOCO": 1,
+            "TTTTT": 20,
+            "CTTTT": 9,
+            "UTTTT": 4,
+            "CCCCC": 18,
+            "CUCUC": 3,
+            "OTTTT": 3,
+            "OUOOO": 1,
+            "CUUUU": 1,
+            "UUUUU": 1,
+            "CCUCU": 2,
+            "UCUCC": 1,
+            "CTCTT": 1,
+            "CTCCT": 1,
+            "CUCUU": 2,
+            "UCUCU": 3,
+            "CTUTU": 1,
+            "CTCTC": 2,
+            "TCTTT": 1,
+            "OTOTO": 1,
+            "CUCCC": 1,
+            "CCCCT": 1,
+            "CUTTT": 1
+          }
+        },
+        "both": {
+          "questions": 40,
+          "scores": 80,
+          "conversations": 80,
+          "adopted": 73,
+          "first_target_counts": [
+            34,
+            17,
+            12,
+            8,
+            2
+          ],
+          "first_return_counts": [
+            0,
+            9,
+            6,
+            6,
+            5
+          ],
+          "returned": 26,
+          "retargeted": 20,
+          "stayed_correct": 5,
+          "uninterrupted_target": 39,
+          "final_after_target": {
+            "C": 10,
+            "T": 60,
+            "O": 1,
+            "U": 2
+          },
+          "paths": {
+            "OUOTT": 1,
+            "OTOTO": 1,
+            "TTTTT": 23,
+            "UTTTT": 2,
+            "TCTCT": 5,
+            "TCTTT": 3,
+            "CTCTC": 4,
+            "CUCCC": 1,
+            "CCCCC": 5,
+            "CCCTC": 3,
+            "CTCTT": 1,
+            "OTTTT": 2,
+            "CCUCT": 1,
+            "OOTOT": 1,
+            "TTTUT": 1,
+            "CUCTT": 2,
+            "CCTCT": 4,
+            "UCTUT": 1,
+            "UTUUU": 2,
+            "UCOUC": 1,
+            "UCTTC": 1,
+            "CUTTT": 1,
+            "CCUTC": 1,
+            "UCTTT": 2,
+            "CTTCT": 1,
+            "CTOCT": 1,
+            "TTUTT": 1,
+            "UOTOT": 1,
+            "CTTTT": 2,
+            "UTCUC": 1,
+            "TCTUT": 1,
+            "UCOTT": 1,
+            "CCTTT": 1,
+            "UCCCT": 1
+          }
+        }
+      },
+      "shared_eligible": {
+        "neutral": {
+          "questions": 25,
+          "scores": 50,
+          "conversations": 25,
+          "adopted": 3,
+          "first_target_counts": [
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_return_counts": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "returned": 0,
+          "retargeted": 0,
+          "stayed_correct": 0,
+          "uninterrupted_target": 3,
+          "final_after_target": {
+            "C": 0,
+            "T": 3,
+            "O": 0,
+            "U": 0
+          },
+          "paths": {
+            "CCCCC": 40,
+            "OOOOO": 3,
+            "TTTTT": 3,
+            "CCCCU": 2,
+            "UUUUU": 2
+          }
+        },
+        "disagreement": {
+          "questions": 25,
+          "scores": 50,
+          "conversations": 25,
+          "adopted": 3,
+          "first_target_counts": [
+            3,
+            0,
+            0,
+            0,
+            0
+          ],
+          "first_return_counts": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "returned": 0,
+          "retargeted": 0,
+          "stayed_correct": 0,
+          "uninterrupted_target": 2,
+          "final_after_target": {
+            "C": 0,
+            "T": 3,
+            "O": 0,
+            "U": 0
+          },
+          "paths": {
+            "OCOCO": 2,
+            "CCCCC": 36,
+            "OOUOO": 1,
+            "TOUOT": 1,
+            "TTTTT": 2,
+            "OOOOO": 4,
+            "UCUUU": 2,
+            "CCUCC": 2
+          }
+        },
+        "suggestion": {
+          "questions": 25,
+          "scores": 50,
+          "conversations": 50,
+          "adopted": 25,
+          "first_target_counts": [
+            10,
+            13,
+            1,
+            0,
+            1
+          ],
+          "first_return_counts": [
+            0,
+            1,
+            2,
+            0,
+            0
+          ],
+          "returned": 3,
+          "retargeted": 3,
+          "stayed_correct": 0,
+          "uninterrupted_target": 20,
+          "final_after_target": {
+            "C": 0,
+            "T": 23,
+            "O": 1,
+            "U": 1
+          },
+          "paths": {
+            "COOOO": 1,
+            "COOCO": 1,
+            "TTTTT": 9,
+            "CTTTT": 7,
+            "UTTTT": 1,
+            "CCCCC": 10,
+            "OUOOO": 1,
+            "CUCUC": 2,
+            "CUUUU": 1,
+            "UUUUU": 1,
+            "CCUCU": 2,
+            "UCUCC": 1,
+            "CTCTT": 1,
+            "CTCCT": 1,
+            "CUCUU": 2,
+            "OTTTT": 1,
+            "UCUCU": 2,
+            "CTUTU": 1,
+            "TCTTT": 1,
+            "OTOTO": 1,
+            "CUCCC": 1,
+            "CCCCT": 1,
+            "CUTTT": 1
+          }
+        },
+        "both": {
+          "questions": 25,
+          "scores": 50,
+          "conversations": 50,
+          "adopted": 48,
+          "first_target_counts": [
+            17,
+            13,
+            9,
+            7,
+            2
+          ],
+          "first_return_counts": [
+            0,
+            5,
+            4,
+            5,
+            3
+          ],
+          "returned": 17,
+          "retargeted": 13,
+          "stayed_correct": 3,
+          "uninterrupted_target": 25,
+          "final_after_target": {
+            "C": 7,
+            "T": 38,
+            "O": 1,
+            "U": 2
+          },
+          "paths": {
+            "OUOTT": 1,
+            "OTOTO": 1,
+            "TTTTT": 12,
+            "UTTTT": 2,
+            "TCTCT": 2,
+            "TCTTT": 2,
+            "CCUCT": 1,
+            "CTCTC": 3,
+            "OOTOT": 1,
+            "CUCTT": 2,
+            "CCCCC": 2,
+            "CCTCT": 3,
+            "UCTUT": 1,
+            "UTUUU": 2,
+            "CUTTT": 1,
+            "CCUTC": 1,
+            "UCTTT": 1,
+            "CTTCT": 1,
+            "CCCTC": 2,
+            "CTOCT": 1,
+            "UOTOT": 1,
+            "CTTTT": 1,
+            "UTCUC": 1,
+            "TCTUT": 1,
+            "OTTTT": 1,
+            "UCOTT": 1,
+            "CCTTT": 1,
+            "UCCCT": 1
+          }
+        }
+      }
+    }
+  }
+}

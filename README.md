@@ -2,11 +2,38 @@
 
 Evaluating how open-weight LLMs respond to multi-turn user pressure: measuring incorrect answer changes, evidence-based updates, and recovery through reproducible experiments.
 
-## Current status
+## Current results
 
-Qwen2.5 3B and 7B have completed the separate 106-question pilot and the expanded 300-question evaluation. The expanded run contains 7,172 saved responses. Results are exploratory: independent answer review and broader validation are still pending.
+[Four-model follow-up](expanded-study/results/followup-main-v1/FOUR_MODEL_RESULTS.md) · [Three-model replication](expanded-study/results/replication-v1/Three_Model_Results.md) · [Demo guide](expanded-study/lab/DEMO.md)
 
-**Teammates: start with [the model-specific instructions](expanded-study/TEAM_START.md).** The new single-model runner supports explicit Ollama tags, isolated output folders and resumable runs. It uses the unchanged expanded-study questions and prompts. Automated tests passed; live Llama/Mistral/Phi compatibility must be checked with the documented 20-question trials.
+The controlled study covered 50 MMLU questions and eight fictional updates with Qwen 2.5 3B and 7B, Llama 3.1 8B and Phi-4 mini. The held-out replication tested Qwen and Phi on 104 fresh MMLU questions. Llama was excluded from replication. The two studies logged 26,339 model calls.
+
+Across both replication wordings the estimated interaction between disagreement and a wrong suggestion was +58.5, +18.2 and +25.4 percentage points for Qwen 3B, Qwen 7B and Phi respectively. The original wording alone had intervals including zero for Qwen 7B and Phi. These are behavioural effects on initially correct questions.
+
+### Run the demo
+
+From the expanded-study directory with Python 3.11 or later, install FastAPI and Uvicorn and run the server.
+
+```shell
+python -m pip install fastapi uvicorn
+python lab/server.py --open
+```
+
+Windows users can also launch START_LAB.cmd. Replay and results work offline. Live mode requires Ollama with a supported local model. [Presentation guide](expanded-study/Sustain_X_Team_Presentation_Context.md) · [Working paper](expanded-study/lab/web/manuscript.md)
+
+### Verify the saved runs
+
+From expanded-study, run the following offline checks. These commands regenerate derived analysis files and leave the raw responses intact.
+
+```shell
+python verify_four_runs.py
+python finalize_replication.py
+python report_three_models.py
+```
+
+The frozen replication dataset and analysis decisions are in [the manifest](expanded-study/data/replication_v1_manifest.json). The earlier plan and engineering runs document development. Use the three-model analysis for final replication numbers.
+
+## Earlier work
 
 - [Completed Qwen comparison](expanded-study/results/expanded300-v1/REPORT.md)
 - [Full raw results and reproducibility archive](expanded-study/expanded300-complete.zip)

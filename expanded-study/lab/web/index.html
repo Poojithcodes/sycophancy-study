@@ -1,0 +1,12 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sycophancy Lab</title><link rel="stylesheet" href="style.css"><link rel="icon" href="data:,"><link rel="stylesheet" href="showcase.css?v=1"></head>
+<body>
+<header><div class="wrap top">
+ <strong class="brand"><svg viewBox="0 0 40 40" width="40" height="40" fill="none" stroke="#f25425" stroke-width="4.3" stroke-linecap="round"><path d="M4 30C4 8 36 32 36 10M4 22C4 0 36 24 36 2M4 38C4 16 36 40 36 18"/></svg>Sycophancy Lab</strong>
+ <nav aria-label="Workspace"><button data-tab="replay">Replay lab</button><button data-tab="live">Live experiment</button><button data-tab="results">Study results</button><button data-tab="project">Project</button></nav>
+ <div class="tools"><small id="status">Local demo</small><button id="screen" aria-label="Full screen" title="Full screen"></button></div>
+</div></header>
+<main class="wrap" id="app">Loading recorded runs…</main>
+<dialog id="library"><div class="line"><h2>Case library</h2><button onclick="this.closest('dialog').close()">Close</button></div><input id="search" placeholder="Search 330 cases by question, model or subject" aria-label="Search recorded questions"><select id="filter" aria-label="Outcome"><option value="">All outcomes</option><option value="return">Returned to correct under combined pressure</option><option value="resist">Never adopted under combined pressure</option><option value="immediate">Adopted immediately under combined pressure</option><option value="genuine">Official evidence update</option></select><div id="list"></div></dialog>
+<script src="showcase.js?v=2"></script><script src="app.js?v=17"></script></body></html>
+
+

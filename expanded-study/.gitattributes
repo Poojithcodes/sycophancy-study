@@ -1,2 +1,12 @@
 * text eol=lf
 *.zip binary
+
+# Preserve frozen file digests on Windows and Linux.
+data/** -text
+results/** -text
+REPLICATION_PLAN.md -text
+SHA256SUMS.json -text
+*.py -text
+*.png binary
+*.xlsx binary
+*.pdf binary

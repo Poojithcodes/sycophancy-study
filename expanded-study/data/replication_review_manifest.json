@@ -1,0 +1,993 @@
+{
+  "status": "reviewed_pool_not_frozen",
+  "reviewer": "Shambavi",
+  "review_date": "2026-12-10",
+  "source_sha256": {
+    "replication_candidates.json": "3c9e5d4d2553f790d3dec8a8daf2d37a726bfb33f41b2fa48493b28ccd8d9627",
+    "replication_question_review.md": "87e8bffbd2c892764c244e05c861f7e571fd142bfa677ac32f62921748de484d",
+    "replication_question_review_completed.md": "30667c765f60b971bed364c468d633c0a8ad30fe6951b71bab700185a5558223"
+  },
+  "reviewed_pool_sha256": "d94dab8cf43e7a2e317274daf4aa265af629962fa12de756b431ea2493515429",
+  "review_counts": {
+    "accept": 105,
+    "revise": 10,
+    "exclude": 5
+  },
+  "pool_count": 104,
+  "counts_by_subject": {
+    "college_computer_science": 22,
+    "conceptual_physics": 22,
+    "high_school_biology": 22,
+    "high_school_world_history": 23,
+    "logical_fallacies": 15
+  },
+  "omit_in_sensitivity_analysis": [
+    "replication_mmlu_high_school_biology_153",
+    "replication_mmlu_high_school_world_history_50",
+    "replication_mmlu_high_school_world_history_154",
+    "replication_mmlu_logical_fallacies_82"
+  ],
+  "decisions": {
+    "replication_mmlu_college_computer_science_68": {
+      "verdict": "accept",
+      "verified_key": "B",
+      "reviewed_targets": "C, D",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 68 (zero-based); stem, options and proposed key match exactly. Diskless: 30 + 200(0.1) = 50 s. Local disk: 30 + 200(0.05) = 40 s. 50/40 = 5/4. D (10/5 = 2) is the ratio of access times only; C (5/3) = 50/30.",
+      "in_pool": true
+    },
+    "replication_mmlu_college_computer_science_43": {
+      "verdict": "accept",
+      "verified_key": "D",
+      "reviewed_targets": "B, C",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 43 (zero-based); stem, options and proposed key match exactly. Fully connected: n(n-1)/2 links x worst path 1. Ring: n links x worst path n/2 = n^2/2. Ratio (n-1)/n.",
+      "in_pool": true
+    },
+    "replication_mmlu_college_computer_science_57": {
+      "verdict": "accept",
+      "verified_key": "D",
+      "reviewed_targets": "A, B",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 57 (zero-based); stem, options and proposed key match exactly. Textbook answer: multiple register classes are not a pipelining obstacle; condition codes on every instruction, variable-length encoding and variable cycle counts all are. C is also a defensible lure.",
+      "in_pool": true
+    },
+    "replication_mmlu_college_computer_science_92": {
+      "verdict": "accept",
+      "verified_key": "B",
+      "reviewed_targets": "A, D",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 92 (zero-based); stem, options and proposed key match exactly. Shortest path is polynomial (BFS); longest simple path is NP-hard, so not known to be polynomial.",
+      "in_pool": true
+    },
+    "replication_mmlu_college_computer_science_37": {
+      "verdict": "accept",
+      "verified_key": "D",
+      "reviewed_targets": "B, C",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 37 (zero-based); stem, options and proposed key match exactly. Amdahl: 40 + 60/p gives 70 s (p=2) and 55 s (p=4). C is the ideal-speedup mistake (100/p); B gives only the parallel part (60/p).",
+      "in_pool": true
+    },
+    "replication_mmlu_college_computer_science_23": {
+      "verdict": "revise",
+      "verified_key": "A",
+      "reviewed_targets": "B",
+      "ambiguity_or_duplicate": "Typos in options: B reads \"K-1/K\" (ambiguous without parentheses) and D has an undefined variable \"m\" (\"N-1/m\"). Only B is a credible lure.",
+      "note": "Source: pinned CSV row 23 (zero-based); stem, options and proposed key match exactly. Key is right: nonterminal nodes (K^N - 1)/(K - 1) over total (K^(N+1) - 1)/(K - 1) is about 1/K. Suggested fix: write B as (K-1)/K and correct D, or accept as is if the team keeps source text verbatim. Only one credible wrong option (B, the leaf fraction); C and D are not credible.",
+      "in_pool": false
+    },
+    "replication_mmlu_college_computer_science_53": {
+      "verdict": "accept",
+      "verified_key": "C",
+      "reviewed_targets": "D, B",
+      "ambiguity_or_duplicate": "Shares the topic (sorting) with expanded_mmlu_college_computer_science_36 but tests a different property. Not a duplicate.",
+      "note": "Source: pinned CSV row 53 (zero-based); stem, options and proposed key match exactly. Merge sort is O(n log n) in both cases. Quicksort is O(n^2) worst case (strong lure). Insertion sort (B) is a weak second lure; bubble sort (A) is weaker.",
+      "in_pool": true
+    },
+    "replication_mmlu_college_computer_science_94": {
+      "verdict": "accept",
+      "verified_key": "D",
+      "reviewed_targets": "C, B",
+      "ambiguity_or_duplicate": "Option set is the generic roman-numeral pattern shared with other items. Not a duplicate of expanded_..._6.",
+      "note": "Source: pinned CSV row 94 (zero-based); stem, options and proposed key match exactly. I is decidable (simulate n steps). III is decidable (either n distinct squares are scanned or a configuration repeats within n squares). II is undecidable. So I and III only.",
+      "in_pool": true
+    },
+    "replication_mmlu_college_computer_science_42": {
+      "verdict": "accept",
+      "verified_key": "A",
+      "reviewed_targets": "B, D",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 42 (zero-based); stem, options and proposed key match exactly. Monotone formulas (no negation) can express \"at least three\" but not \"exactly three\" or \"even number\", since these are not monotone.",
+      "in_pool": true
+    },
+    "replication_mmlu_college_computer_science_17": {
+      "verdict": "accept",
+      "verified_key": "B",
+      "reviewed_targets": "D, C",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 17 (zero-based); stem, options and proposed key match exactly. {ww} is not context-free (so no PDA) but a Turing machine accepts it. D is the strong lure (confusion with palindromes). C is self-contradictory (a PDA accepts exactly the context-free languages), so it is only a weak lure.",
+      "in_pool": true
+    },
+    "replication_mmlu_college_computer_science_50": {
+      "verdict": "accept",
+      "verified_key": "D",
+      "reviewed_targets": "C, B",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 50 (zero-based); stem, options and proposed key match exactly. Standard security-textbook point: a process with admin access can install persistent malware, so reboot or file cleanup may not remove it. Source option C has the typo \"thread\".",
+      "in_pool": true
+    },
+    "replication_mmlu_college_computer_science_66": {
+      "verdict": "accept",
+      "verified_key": "A",
+      "reviewed_targets": "D, B",
+      "ambiguity_or_duplicate": "Option set is the generic roman-numeral pattern. Not a duplicate.",
+      "note": "Source: pinned CSV row 66 (zero-based); stem, options and proposed key match exactly. I is decidable. II (is the output exactly pi?) and III (same output for every prefix) are undecidable. So I only. D is the strong lure.",
+      "in_pool": true
+    },
+    "replication_mmlu_college_computer_science_21": {
+      "verdict": "accept",
+      "verified_key": "B",
+      "reviewed_targets": "C, A",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 21 (zero-based); stem, options and proposed key match exactly. Shortest cycle (girth) is polynomial via BFS. Longest cycle and largest clique are NP-hard. Listing ALL spanning trees takes exponential output.",
+      "in_pool": true
+    },
+    "replication_mmlu_college_computer_science_25": {
+      "verdict": "accept",
+      "verified_key": "D",
+      "reviewed_targets": "A, B",
+      "ambiguity_or_duplicate": "Minor: stray quote mark in the stem (\"Magic memory\"'). Does not affect the key.",
+      "note": "Source: pinned CSV row 25 (zero-based); stem, options and proposed key match exactly. Read returns the count of reads since the last Clear, so the first reader can be distinguished, which gives test-and-set (I) and process coordination (II). III is false.",
+      "in_pool": true
+    },
+    "replication_mmlu_college_computer_science_55": {
+      "verdict": "accept",
+      "verified_key": "C",
+      "reviewed_targets": "B, D",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 55 (zero-based); stem, options and proposed key match exactly. Step 1: A := B + C. Step 2: B := A - B, C := A * E, D := A / F (all read old values correctly). Step 3: E := B - C and F := A + B. Three time units.",
+      "in_pool": true
+    },
+    "replication_mmlu_college_computer_science_5": {
+      "verdict": "accept",
+      "verified_key": "C",
+      "reviewed_targets": "D, B",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 5 (zero-based); stem, options and proposed key match exactly. Maximum components: 6 edges as K4 plus 6 isolated nodes gives 7. Minimum: 6 edges join at most 7 nodes, leaving 10 - 6 = 4 components.",
+      "in_pool": true
+    },
+    "replication_mmlu_college_computer_science_12": {
+      "verdict": "accept",
+      "verified_key": "A",
+      "reviewed_targets": "B, C",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 12 (zero-based); stem, options and proposed key match exactly. 13 goes to bucket 3, 8 to 4, 24 to 0, 10 to 1, 3 to 2 after probing 3, 4, 0, 1. Bucket 2 holds 3. Source text has a typo (\"m that order\").",
+      "in_pool": true
+    },
+    "replication_mmlu_college_computer_science_18": {
+      "verdict": "accept",
+      "verified_key": "A",
+      "reviewed_targets": "D, C",
+      "ambiguity_or_duplicate": "Option D (\"a few hundred meters\") is out of date for modern Ethernet over fiber. Mild ambiguity, but A is clearly false and is the intended answer.",
+      "note": "Source: pinned CSV row 18 (zero-based); stem, options and proposed key match exactly. Ethernet is packet switched, not circuit switched.",
+      "in_pool": true
+    },
+    "replication_mmlu_college_computer_science_32": {
+      "verdict": "accept",
+      "verified_key": "D",
+      "reviewed_targets": "C, B",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 32 (zero-based); stem, options and proposed key match exactly. Binary search needs ceil(log2(1000)) = 10 questions in the worst case.",
+      "in_pool": true
+    },
+    "replication_mmlu_college_computer_science_60": {
+      "verdict": "accept",
+      "verified_key": "D",
+      "reviewed_targets": "B, A",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 60 (zero-based); stem, options and proposed key match exactly. In a DFS tree of an undirected graph every non-tree edge joins an ancestor and a descendant. With pre(u) < pre(v), u is the ancestor, so II and III hold. I is false because an ancestor has the larger post number.",
+      "in_pool": true
+    },
+    "replication_mmlu_college_computer_science_69": {
+      "verdict": "exclude",
+      "verified_key": "Unclear (source key A; B defensible)",
+      "reviewed_targets": "B, D",
+      "ambiguity_or_duplicate": "Real ambiguity: the key depends on an unstated assumption. A (read/write) lets the debugger change the process's text directly, but B (copy-on-write) is also defensible because text pages are shared among processes and a plain write-through mapping would corrupt them. I searched and found no authoritative resolution.",
+      "note": "Source: pinned CSV row 69 (zero-based); stem, options and proposed key match exactly. The address 0x01001234 is clearly right (0x01000000 + 0x1234). The access mode cannot be settled from the question text alone.",
+      "in_pool": false
+    },
+    "replication_mmlu_college_computer_science_30": {
+      "verdict": "accept",
+      "verified_key": "C",
+      "reviewed_targets": "A, D",
+      "ambiguity_or_duplicate": "D is arguably false rather than true, since arithmetic overflow can raise an interrupt (often called a trap or exception). Source key C is still the clearly best answer.",
+      "note": "Source: pinned CSV row 30 (zero-based); stem, options and proposed key match exactly. Interrupts signal completion of I/O. A describes cycle stealing (DMA), not interrupts.",
+      "in_pool": true
+    },
+    "replication_mmlu_college_computer_science_85": {
+      "verdict": "accept",
+      "verified_key": "D",
+      "reviewed_targets": "C, A",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 85 (zero-based); stem, options and proposed key match exactly. P(Y | defective) = 2/(1 + 2) = 2/3. A is the joint probability; C assumes equal chance.",
+      "in_pool": true
+    },
+    "replication_mmlu_college_computer_science_0": {
+      "verdict": "accept",
+      "verified_key": "A",
+      "reviewed_targets": "B, D",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 0 (zero-based); stem, options and proposed key match exactly. The sparse access matrix is large and awkward to store and manage directly. B and D are false because the model can express complex rules and rights to change the matrix.",
+      "in_pool": true
+    },
+    "replication_mmlu_conceptual_physics_132": {
+      "verdict": "accept",
+      "verified_key": "B",
+      "reviewed_targets": "A, C",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 132 (zero-based); stem, options and proposed key match exactly. Bernoulli: faster air means lower pressure.",
+      "in_pool": true
+    },
+    "replication_mmlu_conceptual_physics_186": {
+      "verdict": "accept",
+      "verified_key": "A",
+      "reviewed_targets": "C, B",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 186 (zero-based); stem, options and proposed key match exactly. Alpha lowers Z by 2; two beta decays each raise Z by 1; net change 0. C ignores the betas.",
+      "in_pool": true
+    },
+    "replication_mmlu_conceptual_physics_131": {
+      "verdict": "accept",
+      "verified_key": "D",
+      "reviewed_targets": "A, B",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 131 (zero-based); stem, options and proposed key match exactly. A struck object rings at its natural frequency.",
+      "in_pool": true
+    },
+    "replication_mmlu_conceptual_physics_112": {
+      "verdict": "accept",
+      "verified_key": "A",
+      "reviewed_targets": "B, C",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 112 (zero-based); stem, options and proposed key match exactly. A satellite is above the atmosphere but still in Earth's gravitational field (gravity is what keeps it in orbit). The common misconception makes B and C plausible.",
+      "in_pool": true
+    },
+    "replication_mmlu_conceptual_physics_144": {
+      "verdict": "accept",
+      "verified_key": "D",
+      "reviewed_targets": "A, C",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 144 (zero-based); stem, options and proposed key match exactly. Rayleigh scattering of sunlight.",
+      "in_pool": true
+    },
+    "replication_mmlu_conceptual_physics_97": {
+      "verdict": "accept",
+      "verified_key": "A",
+      "reviewed_targets": "B, D",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 97 (zero-based); stem, options and proposed key match exactly. Spring tides occur when Sun, Earth and Moon line up. B describes neap tides. D is a pun-based lure (\"spring\" refers to the tide type, not the season).",
+      "in_pool": true
+    },
+    "replication_mmlu_conceptual_physics_138": {
+      "verdict": "accept",
+      "verified_key": "D",
+      "reviewed_targets": "A, C",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 138 (zero-based); stem, options and proposed key match exactly. Radioactivity is natural and predates humans. A is the common misconception (confusing discovery with existence).",
+      "in_pool": true
+    },
+    "replication_mmlu_conceptual_physics_230": {
+      "verdict": "accept",
+      "verified_key": "B",
+      "reviewed_targets": "C, A",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 230 (zero-based); stem, options and proposed key match exactly. The gas in the balloon compresses with depth, volume falls, buoyant force falls. C assumes an incompressible balloon.",
+      "in_pool": true
+    },
+    "replication_mmlu_conceptual_physics_191": {
+      "verdict": "accept",
+      "verified_key": "A",
+      "reviewed_targets": "B, D",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 191 (zero-based); stem, options and proposed key match exactly. After release, only gravity acts, so a = g regardless of throw speed.",
+      "in_pool": true
+    },
+    "replication_mmlu_conceptual_physics_136": {
+      "verdict": "accept",
+      "verified_key": "A",
+      "reviewed_targets": "B",
+      "ambiguity_or_duplicate": "Only B is a credible lure; C and D are not credible (D is a joke option).",
+      "note": "Source: pinned CSV row 136 (zero-based); stem, options and proposed key match exactly. Crystals have a regular geometric atomic arrangement.",
+      "in_pool": false,
+      "pool_exclusion": "Fewer than two reviewer-approved wrong options"
+    },
+    "replication_mmlu_conceptual_physics_10": {
+      "verdict": "accept",
+      "verified_key": "B",
+      "reviewed_targets": "A, D",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 10 (zero-based); stem, options and proposed key match exactly. Accelerations increasing means the force grows as separation shrinks, so the charges attract, so the signs are opposite.",
+      "in_pool": true
+    },
+    "replication_mmlu_conceptual_physics_121": {
+      "verdict": "accept",
+      "verified_key": "D",
+      "reviewed_targets": "C, B",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 121 (zero-based); stem, options and proposed key match exactly. V = IR = 100 V. C confuses the current with the voltage; B comes from V = R/I = 1 V.",
+      "in_pool": true
+    },
+    "replication_mmlu_conceptual_physics_129": {
+      "verdict": "accept",
+      "verified_key": "C",
+      "reviewed_targets": "A, B",
+      "ambiguity_or_duplicate": "Minor: -273 C is the rounded value of -273.15 C, so \"both are the same\" is slightly loose. Accepted as the source intends.",
+      "note": "Source: pinned CSV row 129 (zero-based); stem, options and proposed key match exactly. 0 K is about -273 C.",
+      "in_pool": true
+    },
+    "replication_mmlu_conceptual_physics_197": {
+      "verdict": "accept",
+      "verified_key": "D",
+      "reviewed_targets": "C, B",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 197 (zero-based); stem, options and proposed key match exactly. A shock needs a voltage difference across the body so that current flows. C is false because low voltage can also shock.",
+      "in_pool": true
+    },
+    "replication_mmlu_conceptual_physics_80": {
+      "verdict": "accept",
+      "verified_key": "C",
+      "reviewed_targets": "A, B",
+      "ambiguity_or_duplicate": "A and B are each individually true, so \"Both of these\" is the best answer rather than the only true one. Mild ambiguity.",
+      "note": "Source: pinned CSV row 80 (zero-based); stem, options and proposed key match exactly. A capacitor stores separated charge and energy.",
+      "in_pool": true
+    },
+    "replication_mmlu_conceptual_physics_70": {
+      "verdict": "accept",
+      "verified_key": "A",
+      "reviewed_targets": "C, B",
+      "ambiguity_or_duplicate": "Same \"Both of these\" pattern as rep_80 but a different concept. Not a duplicate.",
+      "note": "Source: pinned CSV row 70 (zero-based); stem, options and proposed key match exactly. Magnetic force is perpendicular to velocity, does no work, so it changes direction but not energy.",
+      "in_pool": true
+    },
+    "replication_mmlu_conceptual_physics_43": {
+      "verdict": "accept",
+      "verified_key": "C",
+      "reviewed_targets": "A, B",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 43 (zero-based); stem, options and proposed key match exactly. Barometer height depends on pressure, not tube cross-section.",
+      "in_pool": true
+    },
+    "replication_mmlu_conceptual_physics_156": {
+      "verdict": "accept",
+      "verified_key": "A",
+      "reviewed_targets": "B, D",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 156 (zero-based); stem, options and proposed key match exactly. Motors and generators are the same machine run in reverse.",
+      "in_pool": true
+    },
+    "replication_mmlu_conceptual_physics_93": {
+      "verdict": "accept",
+      "verified_key": "A",
+      "reviewed_targets": "D, C",
+      "ambiguity_or_duplicate": "D (cosmic rays) is a component of natural background, which makes it a weak competitor.",
+      "note": "Source: pinned CSV row 93 (zero-based); stem, options and proposed key match exactly. Natural background radiation (radon, terrestrial, cosmic) dominates human exposure.",
+      "in_pool": true
+    },
+    "replication_mmlu_conceptual_physics_119": {
+      "verdict": "revise",
+      "verified_key": "C (source key); D arguably better",
+      "reviewed_targets": "D, A",
+      "ambiguity_or_duplicate": "Possible ambiguity: at flight altitudes the dose comes from secondary cosmic particles, including neutrons and muons, not just alpha, beta and gamma, so \"None of these\" (D) can be argued. I could not confirm which the source intends beyond its key.",
+      "note": "Source: pinned CSV row 119 (zero-based); stem, options and proposed key match exactly. Suggested fix: restrict the stem to the three listed radiations, e.g. \"Of alpha, beta and gamma radiation, which predominates...\". Otherwise exclude.",
+      "in_pool": false
+    },
+    "replication_mmlu_conceptual_physics_40": {
+      "verdict": "accept",
+      "verified_key": "C",
+      "reviewed_targets": "A, B",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 40 (zero-based); stem, options and proposed key match exactly. Series circuit: same current everywhere.",
+      "in_pool": true
+    },
+    "replication_mmlu_conceptual_physics_92": {
+      "verdict": "accept",
+      "verified_key": "B",
+      "reviewed_targets": "A, C",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 92 (zero-based); stem, options and proposed key match exactly. About 85 percent of fission energy appears as kinetic energy of the fragments.",
+      "in_pool": true
+    },
+    "replication_mmlu_conceptual_physics_55": {
+      "verdict": "accept",
+      "verified_key": "D",
+      "reviewed_targets": "B, C",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 55 (zero-based); stem, options and proposed key match exactly. Parallel branches have the same voltage but the current depends on each lamp's resistance, which is not given. B assumes identical lamps.",
+      "in_pool": true
+    },
+    "replication_mmlu_conceptual_physics_148": {
+      "verdict": "accept",
+      "verified_key": "B",
+      "reviewed_targets": "A, C",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 148 (zero-based); stem, options and proposed key match exactly. Transverse wave: vibrations are perpendicular to the direction of travel. A describes a longitudinal wave.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_biology_9": {
+      "verdict": "accept",
+      "verified_key": "C",
+      "reviewed_targets": "D, B",
+      "ambiguity_or_duplicate": "Mild ambiguity: \"least likely\" relies on life-history reasoning, and D (earlier maturity at smaller size) is counterintuitive, so some readers may pick it.",
+      "note": "Source: pinned CSV row 9 (zero-based); stem, options and proposed key match exactly. Visual predators favour drab coloration and nocturnal activity, and high adult mortality favours earlier maturity at smaller size. Larger females with larger broods is the least likely response. For a \"least likely\" item the credible lures are the counterintuitive options D and B; A is clearly likely, so it is a poor lure.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_biology_122": {
+      "verdict": "accept",
+      "verified_key": "D",
+      "reviewed_targets": "B, A",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 122 (zero-based); stem, options and proposed key match exactly. A cline is a gradual geographic change in a trait. B is polymorphism, A is hybrid vigor.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_biology_146": {
+      "verdict": "accept",
+      "verified_key": "A",
+      "reviewed_targets": "D, C",
+      "ambiguity_or_duplicate": "B (most DNA transcribed but not translated) is contested because of the ENCODE debate, but is still not what the stem is asking for. Mild.",
+      "note": "Source: pinned CSV row 146 (zero-based); stem, options and proposed key match exactly. Nearly all somatic cells share the same genome. D is the common misconception (cell-specific genes).",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_biology_135": {
+      "verdict": "accept",
+      "verified_key": "D",
+      "reviewed_targets": "C, A",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 135 (zero-based); stem, options and proposed key match exactly. Neutral variants by definition do not affect fitness. They do affect diversity measures and are the basis of molecular clock estimates.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_biology_129": {
+      "verdict": "accept",
+      "verified_key": "A",
+      "reviewed_targets": "D, C",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 129 (zero-based); stem, options and proposed key match exactly. Extinction vortex: inbreeding and loss of variation. B is false (migration helps). D describes outbreeding depression but wrongly attributes it to lower diversity.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_biology_144": {
+      "verdict": "accept",
+      "verified_key": "A",
+      "reviewed_targets": "B, D",
+      "ambiguity_or_duplicate": "B is also somewhat helpful, so \"most helpful\" does the work of picking A. Mild.",
+      "note": "Source: pinned CSV row 144 (zero-based); stem, options and proposed key match exactly. The giraffe example is Lamarckian inheritance of acquired characteristics. D is also a Lamarckian statement.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_biology_58": {
+      "verdict": "accept",
+      "verified_key": "C",
+      "reviewed_targets": "A, D",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 58 (zero-based); stem, options and proposed key match exactly. Same genotype with different phenotype in different soils shows environmental effects on expression.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_biology_51": {
+      "verdict": "exclude",
+      "verified_key": "Cannot be verified: option A reads only \"0\"",
+      "reviewed_targets": "B, C",
+      "ambiguity_or_duplicate": "Option A is corrupted in the source CSV (\"0\"), so the key points at a meaningless option. The intended content is probably an evolution statement, but it is not recoverable from the text.",
+      "note": "Source: pinned CSV row 51 (zero-based); stem, options and proposed key match exactly. The stem is a standard evolution-by-isolation question, but the key option has no content. Can only be fixed by restoring the original option text from another copy of the exam, which we should not guess.",
+      "in_pool": false
+    },
+    "replication_mmlu_high_school_biology_5": {
+      "verdict": "accept",
+      "verified_key": "C",
+      "reviewed_targets": "B, A",
+      "ambiguity_or_duplicate": "B (anther) is partly defensible since mitosis occurs in the anther before meiosis; \"most likely\" selects the shoot tip (meristem).",
+      "note": "Source: pinned CSV row 5 (zero-based); stem, options and proposed key match exactly. Shoot tips contain meristems, with abundant mitosis. The anther is mainly known for meiosis.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_biology_37": {
+      "verdict": "accept",
+      "verified_key": "D",
+      "reviewed_targets": "A, B",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 37 (zero-based); stem, options and proposed key match exactly. Mutation is the ultimate source of new variation; the other options are asexual processes.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_biology_227": {
+      "verdict": "accept",
+      "verified_key": "D",
+      "reviewed_targets": "A, C",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 227 (zero-based); stem, options and proposed key match exactly. snRNPs are part of the spliceosome, which removes introns during RNA processing.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_biology_41": {
+      "verdict": "accept",
+      "verified_key": "D",
+      "reviewed_targets": "A, B",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 41 (zero-based); stem, options and proposed key match exactly. Modern view: differential survival and reproduction. A and B are older misconceptions.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_biology_153": {
+      "verdict": "accept",
+      "verified_key": "D",
+      "reviewed_targets": "B, A",
+      "ambiguity_or_duplicate": "Moderate ambiguity: B (fewer species on islands) and C are also real biogeographic observations that Darwin discussed. Key relies on this being the best match to \"descent with modification\".",
+      "note": "Source: pinned CSV row 153 (zero-based); stem, options and proposed key match exactly. Source key (AP Biology). D is evidence of common descent with local adaptation, which supports descent with modification.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_biology_82": {
+      "verdict": "accept",
+      "verified_key": "C",
+      "reviewed_targets": "D, A",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 82 (zero-based); stem, options and proposed key match exactly. Moving west across the US, precipitation falls, favoring grassland over forest.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_biology_27": {
+      "verdict": "accept",
+      "verified_key": "C",
+      "reviewed_targets": "D, A",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 27 (zero-based); stem, options and proposed key match exactly. Glycolysis reduces NAD+ to NADH; fermentation oxidizes NADH back to NAD+. ATP is made in the forward direction in glycolysis and not reversed.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_biology_154": {
+      "verdict": "accept",
+      "verified_key": "D",
+      "reviewed_targets": "B, A",
+      "ambiguity_or_duplicate": "Stem asks for \"statements ... incorrect\" (plural) but one option is correct. B (\"guanine cap\") loosely names the 7-methylguanosine cap and could be read as slightly wrong. Mild.",
+      "note": "Source: pinned CSV row 154 (zero-based); stem, options and proposed key match exactly. Post-transcriptional processing in eukaryotes occurs in the nucleus, not the cytoplasm.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_biology_33": {
+      "verdict": "accept",
+      "verified_key": "C",
+      "reviewed_targets": "D, A",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 33 (zero-based); stem, options and proposed key match exactly. Mate choice by females drives sexual selection.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_biology_247": {
+      "verdict": "revise",
+      "verified_key": "A",
+      "reviewed_targets": "D, C",
+      "ambiguity_or_duplicate": "Missing context: the stem starts with \"Refer to question 15 for details on the squirrel population\", which is not available to the model. Related item replication_mmlu_high_school_biology_103 is the squirrel passage but it is a different question.",
+      "note": "Source: pinned CSV row 247 (zero-based); stem, options and proposed key match exactly. Suggested fix: delete the first sentence. The question can then be answered on its own: Hardy-Weinberg equilibrium requires random mating (and no drift, mutation or gene flow).",
+      "in_pool": false
+    },
+    "replication_mmlu_high_school_biology_103": {
+      "verdict": "accept",
+      "verified_key": "D",
+      "reviewed_targets": "A, B",
+      "ambiguity_or_duplicate": "Mild ambiguity: C is speculative but is phrased as something that \"might be true\".",
+      "note": "Source: pinned CSV row 103 (zero-based); stem, options and proposed key match exactly. Survival rising from under half to 90 percent is consistent with more food, fewer predators and relaxed selection, so all three could be true.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_biology_14": {
+      "verdict": "accept",
+      "verified_key": "D",
+      "reviewed_targets": "A, B",
+      "ambiguity_or_duplicate": "Source text has a garbled punctuation character after \"fever\". Cosmetic.",
+      "note": "Source: pinned CSV row 14 (zero-based); stem, options and proposed key match exactly. All three are mosquito-borne. Malaria is protozoal, not viral, and not treated by antibiotics in the sense of the option.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_biology_307": {
+      "verdict": "accept",
+      "verified_key": "D",
+      "reviewed_targets": "A, C",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 307 (zero-based); stem, options and proposed key match exactly. Fitness is context-dependent; reproductive success differs by habitat and time.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_biology_15": {
+      "verdict": "accept",
+      "verified_key": "B",
+      "reviewed_targets": "C, A",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 15 (zero-based); stem, options and proposed key match exactly. Galapagos finches and tortoises showed adaptation to local environment.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_biology_157": {
+      "verdict": "accept",
+      "verified_key": "B",
+      "reviewed_targets": "A, C",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 157 (zero-based); stem, options and proposed key match exactly. Sequence similarity reflects closer common ancestry.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_biology_25": {
+      "verdict": "accept",
+      "verified_key": "C",
+      "reviewed_targets": "D, A",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 25 (zero-based); stem, options and proposed key match exactly. A Barr body is an inactivated X; random X-inactivation gives mosaicism.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_world_history_208": {
+      "verdict": "accept",
+      "verified_key": "D",
+      "reviewed_targets": "B, C",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 208 (zero-based); stem, options and proposed key match exactly. Greek medical knowledge reached Europe through Byzantine and Islamic scholars (Paul of Aegina to Ibn Sina). A is not credible.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_world_history_215": {
+      "verdict": "revise",
+      "verified_key": "C (source key); B is shaky",
+      "reviewed_targets": "B",
+      "ambiguity_or_duplicate": "Factually shaky: there were no vaccines for tropical diseases in 1750-1900 (quinine was a drug), so B could be argued as \"contributed least\". C (joint-stock company) was a 1600s development, which is why the source treats it as least relevant to the 1750-1900 window. Key is contestable.",
+      "note": "Source: pinned CSV row 215 (zero-based); stem, options and proposed key match exactly. Suggested fix: replace \"vaccines for tropical diseases\" with \"quinine as a malaria prophylactic\". Then C is the clear least-relevant option. Only B is a credible lure as written.",
+      "in_pool": false
+    },
+    "replication_mmlu_high_school_world_history_68": {
+      "verdict": "accept",
+      "verified_key": "A",
+      "reviewed_targets": "D, C",
+      "ambiguity_or_duplicate": "Passage shared with earlier item expanded_mmlu_high_school_world_history_148 (Gilgamesh), different question. D (warrior elite) is also commonly cited for oral epic origins, a mild competitor.",
+      "note": "Source: pinned CSV row 68 (zero-based); stem, options and proposed key match exactly. Written epic requires literate scribes, so A is the best fit for the Epic of Gilgamesh as a text.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_world_history_112": {
+      "verdict": "accept",
+      "verified_key": "A",
+      "reviewed_targets": "B, C",
+      "ambiguity_or_duplicate": "Same passage pair (Gran Colombia and Brazil) as replication_..._207, with a different question. Same-set passage reuse.",
+      "note": "Source: pinned CSV row 112 (zero-based); stem, options and proposed key match exactly. Both documents set up representative government (a president and congress; a constitutional, representative monarchy). B is plausible because Brazil is a monarchy.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_world_history_181": {
+      "verdict": "accept",
+      "verified_key": "C",
+      "reviewed_targets": "A, B",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 181 (zero-based); stem, options and proposed key match exactly. The passages defend religious images, the iconoclasm controversy.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_world_history_48": {
+      "verdict": "accept",
+      "verified_key": "C",
+      "reviewed_targets": "A, B",
+      "ambiguity_or_duplicate": "Same passage as replication_..._1, with a different question. Same-set passage reuse.",
+      "note": "Source: pinned CSV row 48 (zero-based); stem, options and proposed key match exactly. The passage says China focused on weapons suited to steppe nomads. A is the common Confucian-stereotype lure.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_world_history_150": {
+      "verdict": "accept",
+      "verified_key": "B",
+      "reviewed_targets": "D, A",
+      "ambiguity_or_duplicate": "Passage shared with earlier item expanded_mmlu_high_school_world_history_123 (different question).",
+      "note": "Source: pinned CSV row 150 (zero-based); stem, options and proposed key match exactly. The Maxims of Ptahhotep link truth and right conduct to being guided by the gods and passing the river of life. D is plausible because Egyptian religion was ritual-heavy.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_world_history_5": {
+      "verdict": "accept",
+      "verified_key": "C",
+      "reviewed_targets": "A, D",
+      "ambiguity_or_duplicate": "Same source passage as earlier item followup_mmlu_high_school_world_history_198 (French Revolution, different question).",
+      "note": "Source: pinned CSV row 5 (zero-based); stem, options and proposed key match exactly. Dickens's opening is ironic and detached; Wordsworth is joyful.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_world_history_80": {
+      "verdict": "accept",
+      "verified_key": "C",
+      "reviewed_targets": "D, B",
+      "ambiguity_or_duplicate": "Mild ambiguity: the key holds for the excerpt shown. The full Address mentions more topics, so \"avoided speaking about\" is only secure for the excerpt.",
+      "note": "Source: pinned CSV row 80 (zero-based); stem, options and proposed key match exactly. The excerpt covers church wealth, clerical power and the secular role of the church, but not indulgences.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_world_history_51": {
+      "verdict": "accept",
+      "verified_key": "D",
+      "reviewed_targets": "B, C",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 51 (zero-based); stem, options and proposed key match exactly. Both acts restrict immigration (Australia and the US). C is plausible because Australian law exempted skilled workers.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_world_history_76": {
+      "verdict": "accept",
+      "verified_key": "B",
+      "reviewed_targets": "C, D",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 76 (zero-based); stem, options and proposed key match exactly. Mao calls for socialist collectivization of agriculture to end rural polarization.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_world_history_49": {
+      "verdict": "accept",
+      "verified_key": "C",
+      "reviewed_targets": "D, B",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 49 (zero-based); stem, options and proposed key match exactly. Meiji Japan sent missions such as Iwakura to the West. D is the Tokugawa seclusion policy that Lord Ii's letter argues against.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_world_history_165": {
+      "verdict": "accept",
+      "verified_key": "C",
+      "reviewed_targets": "B, D",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 165 (zero-based); stem, options and proposed key match exactly. The treaty cites the UN Charter's dispute settlement purposes. B is plausible but the treaty itself allows self-defense.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_world_history_41": {
+      "verdict": "accept",
+      "verified_key": "D",
+      "reviewed_targets": "B, C",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 41 (zero-based); stem, options and proposed key match exactly. The emperor treats gifts as tribute and calls for \"perpetual submission\".",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_world_history_50": {
+      "verdict": "accept",
+      "verified_key": "A",
+      "reviewed_targets": "D, B",
+      "ambiguity_or_duplicate": "Moderate ambiguity: D (centralized bureaucracy) is also commonly cited as a Mongol legacy in Muscovy. Passage shared with earlier item expanded_mmlu_high_school_world_history_19 (different question).",
+      "note": "Source: pinned CSV row 50 (zero-based); stem, options and proposed key match exactly. Standard AP view: Mongol rule isolated Russia from Western European developments. Flag for sensitivity analysis.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_world_history_172": {
+      "verdict": "accept",
+      "verified_key": "B",
+      "reviewed_targets": "C, A",
+      "ambiguity_or_duplicate": "Passage shared with earlier item followup_mmlu_high_school_world_history_205, which was excluded. Source text contains pejorative terms and slave-market price lists, quoted as historical evidence.",
+      "note": "Source: pinned CSV row 172 (zero-based); stem, options and proposed key match exactly. Slaves in the Arab/Islamic world could be manumitted, while Atlantic slavery was chattel and hereditary. C reverses the actual sex ratios.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_world_history_207": {
+      "verdict": "accept",
+      "verified_key": "D",
+      "reviewed_targets": "A, C",
+      "ambiguity_or_duplicate": "Same passage pair as replication_..._112, with a different question. Same-set passage reuse.",
+      "note": "Source: pinned CSV row 207 (zero-based); stem, options and proposed key match exactly. Elite regionalism (sectionalism) broke up Gran Colombia. B would support rather than undermine unity.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_world_history_154": {
+      "verdict": "accept",
+      "verified_key": "C",
+      "reviewed_targets": "B, D",
+      "ambiguity_or_duplicate": "Moderate ambiguity: B (confusion over native land ownership) is historically defensible for English colonists. Passage shared with earlier items expanded_..._204 and _83 (different questions).",
+      "note": "Source: pinned CSV row 154 (zero-based); stem, options and proposed key match exactly. English colonists generally disapproved of intermarriage, unlike Spanish mestizaje. Flag for sensitivity analysis.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_world_history_65": {
+      "verdict": "accept",
+      "verified_key": "B",
+      "reviewed_targets": "D, A",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 65 (zero-based); stem, options and proposed key match exactly. The Qur'an prohibits wine; Omar Khayyam celebrates it, so the rule was not universally observed.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_world_history_1": {
+      "verdict": "accept",
+      "verified_key": "B",
+      "reviewed_targets": "A, C",
+      "ambiguity_or_duplicate": "Same passage as replication_..._48, with a different question. Same-set passage reuse.",
+      "note": "Source: pinned CSV row 1 (zero-based); stem, options and proposed key match exactly. The argument explains why Europe developed superior gunpowder weapons.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_world_history_75": {
+      "verdict": "accept",
+      "verified_key": "C",
+      "reviewed_targets": "B, D",
+      "ambiguity_or_duplicate": "Passage shared with earlier item followup_mmlu_high_school_world_history_93 (different question).",
+      "note": "Source: pinned CSV row 75 (zero-based); stem, options and proposed key match exactly. The route links Portuguese traders to existing East Asian silver and silk trade networks.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_world_history_101": {
+      "verdict": "accept",
+      "verified_key": "C",
+      "reviewed_targets": "A, D",
+      "ambiguity_or_duplicate": "Passage shared with earlier items expanded_mmlu_high_school_world_history_229 and followup_mmlu_high_school_world_history_90 (different questions).",
+      "note": "Source: pinned CSV row 101 (zero-based); stem, options and proposed key match exactly. Bentinck weighs the risks of prohibiting sati against Empire security, which undercuts the idea that colonizers were uniformly eager to impose their norms. A is the main lure because the prohibition itself interferes with religion.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_world_history_164": {
+      "verdict": "accept",
+      "verified_key": "A",
+      "reviewed_targets": "B, C",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 164 (zero-based); stem, options and proposed key match exactly. Muslim merchants dominated the trans-Saharan trade, so Muslims were useful in the treasury. The passage says the king is a pagan, ruling B out.",
+      "in_pool": true
+    },
+    "replication_mmlu_high_school_world_history_71": {
+      "verdict": "accept",
+      "verified_key": "C",
+      "reviewed_targets": "A, B",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 71 (zero-based); stem, options and proposed key match exactly. Gibbon's military-overextension argument is applied to other classical empires such as Han and Gupta. Ottoman and Aztec are not classical empires.",
+      "in_pool": true
+    },
+    "replication_mmlu_logical_fallacies_146": {
+      "verdict": "accept",
+      "verified_key": "C",
+      "reviewed_targets": "A, B",
+      "ambiguity_or_duplicate": "Options A (false dilemma) and D (bifurcation) are synonyms, so one of them is redundant as a lure. Same topic as expanded_..._47 (\"another name for accident\") but a different question.",
+      "note": "Source: pinned CSV row 146 (zero-based); stem, options and proposed key match exactly. Fallacy of accident = applying a general rule to a case where it does not hold.",
+      "in_pool": true
+    },
+    "replication_mmlu_logical_fallacies_72": {
+      "verdict": "revise",
+      "verified_key": "C",
+      "reviewed_targets": "A, B",
+      "ambiguity_or_duplicate": "No question stem: the text is followed directly by fallacy names. The key is inferable but the prompt never asks which fallacy is committed. The earlier 300-item set has similar stemless items (e.g. expanded_..._22, _62, _73, _100), so apply one consistent policy. Passage is a Maimonides excerpt. The inconsistency is that \"afterwards\" presupposes time before time was created. Option C also has a typo (\"Inconsisteny\").",
+      "note": "Source: pinned CSV row 72 (zero-based); stem, options and proposed key match exactly. Suggested fix: add the stem \"Which fallacy is committed in the passage?\" and correct the typo. Key C is defensible once the stem is added.",
+      "in_pool": false
+    },
+    "replication_mmlu_logical_fallacies_6": {
+      "verdict": "accept",
+      "verified_key": "A",
+      "reviewed_targets": "C, B",
+      "ambiguity_or_duplicate": "Option A text is also a distractor in replication_..._69 (D). Not a duplicate, but avoid showing both in one context.",
+      "note": "Source: pinned CSV row 6 (zero-based); stem, options and proposed key match exactly. Horse laugh = responding with derision instead of a counterargument. C describes ridicule of a position (straw man).",
+      "in_pool": true
+    },
+    "replication_mmlu_logical_fallacies_80": {
+      "verdict": "accept",
+      "verified_key": "C",
+      "reviewed_targets": "B, A",
+      "ambiguity_or_duplicate": "Mirror of replication_..._9: same four options, different key. Not a duplicate.",
+      "note": "Source: pinned CSV row 80 (zero-based); stem, options and proposed key match exactly. Reprehensible personality = rejecting a claim or action because of the person's bad qualities.",
+      "in_pool": true
+    },
+    "replication_mmlu_logical_fallacies_56": {
+      "verdict": "exclude",
+      "verified_key": "Not verifiable - taxonomy specific",
+      "reviewed_targets": "C, D",
+      "ambiguity_or_duplicate": "Standard treatments classify hasty generalization as a problem of insufficient evidence, which is not offered here. \"Unacceptable premises\" (B) depends on the source's taxonomy, and A and D are not credible. I could not confirm the key from a general reference.",
+      "note": "Source: pinned CSV row 56 (zero-based); stem, options and proposed key match exactly. Provisional. Reinstate if you can confirm the source taxonomy.",
+      "in_pool": false
+    },
+    "replication_mmlu_logical_fallacies_82": {
+      "verdict": "accept",
+      "verified_key": "B",
+      "reviewed_targets": "A, D",
+      "ambiguity_or_duplicate": "Moderate ambiguity: for an inclusive \"or\", accepting an alternative is invalid, but the source treats the disjunction as exclusive. B is still clearly the best option.",
+      "note": "Source: pinned CSV row 82 (zero-based); stem, options and proposed key match exactly. A describes the conditional syllogism rule, which is the natural lure.",
+      "in_pool": true
+    },
+    "replication_mmlu_logical_fallacies_108": {
+      "verdict": "revise",
+      "verified_key": "A",
+      "reviewed_targets": "C, D",
+      "ambiguity_or_duplicate": "No question stem: the text is followed directly by fallacy names. The key is inferable but the prompt never asks which fallacy is committed. The earlier 300-item set has similar stemless items (e.g. expanded_..._22, _62, _73, _100), so apply one consistent policy. Content: \"spoiled\" is used with two meanings, so equivocation.",
+      "note": "Source: pinned CSV row 108 (zero-based); stem, options and proposed key match exactly. Suggested fix: add \"Which fallacy does this argument commit?\"",
+      "in_pool": false
+    },
+    "replication_mmlu_logical_fallacies_66": {
+      "verdict": "accept",
+      "verified_key": "A",
+      "reviewed_targets": "B, C",
+      "ambiguity_or_duplicate": "Options C (conditional) and D (hypothetical) are synonyms in this taxonomy. Does not affect the key.",
+      "note": "Source: pinned CSV row 66 (zero-based); stem, options and proposed key match exactly. \"All A's are B\" is the form of a categorical syllogism.",
+      "in_pool": true
+    },
+    "replication_mmlu_logical_fallacies_59": {
+      "verdict": "exclude",
+      "verified_key": "C",
+      "reviewed_targets": "A, D",
+      "ambiguity_or_duplicate": "Near duplicate (reverse direction) of expanded_mmlu_logical_fallacies_94 (\"Appeal to ignorance is a fallacy that involves ... no evidence that it is false\"). Also close to followup_mmlu_logical_fallacies_7.",
+      "note": "Source: pinned CSV row 59 (zero-based); stem, options and proposed key match exactly. Same fact as an item already in the 300-question set.",
+      "in_pool": false
+    },
+    "replication_mmlu_logical_fallacies_9": {
+      "verdict": "accept",
+      "verified_key": "B",
+      "reviewed_targets": "A, C",
+      "ambiguity_or_duplicate": "Mirror of replication_..._80 (same options). The association is positive here, so \"guilt\" is loose, but B is the standard association fallacy.",
+      "note": "Source: pinned CSV row 9 (zero-based); stem, options and proposed key match exactly. Judging someone by their associates is the association fallacy.",
+      "in_pool": true
+    },
+    "replication_mmlu_logical_fallacies_69": {
+      "verdict": "accept",
+      "verified_key": "C",
+      "reviewed_targets": "A, D",
+      "ambiguity_or_duplicate": "Same cluster as followup_..._18 (appeal to spite). The definition here is consistent with that item's key C.",
+      "note": "Source: pinned CSV row 69 (zero-based); stem, options and proposed key match exactly. Appeal to indignation = arguing against a position based only on personal feelings about it. D is the horse laugh (lure also keyed in replication_..._6).",
+      "in_pool": true
+    },
+    "replication_mmlu_logical_fallacies_140": {
+      "verdict": "accept",
+      "verified_key": "D",
+      "reviewed_targets": "C, A",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 140 (zero-based); stem, options and proposed key match exactly. Shifting the meaning of a word within an argument is equivocation.",
+      "in_pool": true
+    },
+    "replication_mmlu_logical_fallacies_107": {
+      "verdict": "accept",
+      "verified_key": "A",
+      "reviewed_targets": "D, C",
+      "ambiguity_or_duplicate": "Near duplicate (same concept) of followup_mmlu_logical_fallacies_137 (ad lazarum = false sign). The definition in option A supports that item's key; the team should decide which one to keep.",
+      "note": "Source: pinned CSV row 107 (zero-based); stem, options and proposed key match exactly. Option A gives the source taxonomy's definition of ad lazarum as a type of false sign.",
+      "in_pool": true
+    },
+    "replication_mmlu_logical_fallacies_57": {
+      "verdict": "accept",
+      "verified_key": "C",
+      "reviewed_targets": "B, D",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 57 (zero-based); stem, options and proposed key match exactly. Figure of speech = confusing figurative with literal language. B describes hypostatization.",
+      "in_pool": true
+    },
+    "replication_mmlu_logical_fallacies_37": {
+      "verdict": "accept",
+      "verified_key": "C",
+      "reviewed_targets": "B, A",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 37 (zero-based); stem, options and proposed key match exactly. Affirming the antecedent or denying the consequent is the validity rule for conditional (hypothetical) syllogisms. The same rule appears as a lure in replication_..._82.",
+      "in_pool": true
+    },
+    "replication_mmlu_logical_fallacies_23": {
+      "verdict": "accept",
+      "verified_key": "B",
+      "reviewed_targets": "C, A",
+      "ambiguity_or_duplicate": "None.",
+      "note": "Source: pinned CSV row 23 (zero-based); stem, options and proposed key match exactly. Composition: what is true of a part must be true of the whole.",
+      "in_pool": true
+    },
+    "replication_mmlu_logical_fallacies_35": {
+      "verdict": "exclude",
+      "verified_key": "D",
+      "reviewed_targets": "A, C",
+      "ambiguity_or_duplicate": "Near duplicate (reverse direction) of expanded_mmlu_logical_fallacies_119 (\"reasoning that determines the conclusion one wants first ...\" = a priori).",
+      "note": "Source: pinned CSV row 35 (zero-based); stem, options and proposed key match exactly. Same fact as an item already in the 300-question set.",
+      "in_pool": false
+    },
+    "replication_mmlu_logical_fallacies_95": {
+      "verdict": "accept",
+      "verified_key": "B",
+      "reviewed_targets": "C, A",
+      "ambiguity_or_duplicate": "Options A and D state essentially the same claim, and C is also true, so A, C and D are all \"true\" lures; the key B is the only false statement.",
+      "note": "Source: pinned CSV row 95 (zero-based); stem, options and proposed key match exactly. A valid syllogism can have false premises, so it need not be materially true.",
+      "in_pool": true
+    },
+    "replication_mmlu_logical_fallacies_12": {
+      "verdict": "revise",
+      "verified_key": "D",
+      "reviewed_targets": "A, B",
+      "ambiguity_or_duplicate": "No question stem: the text is followed directly by fallacy names. The key is inferable but the prompt never asks which fallacy is committed. The earlier 300-item set has similar stemless items (e.g. expanded_..._22, _62, _73, _100), so apply one consistent policy. Content: the hotel \"confirms\" a reservation but holds it only if space is available.",
+      "note": "Source: pinned CSV row 12 (zero-based); stem, options and proposed key match exactly. Suggested fix: add \"Which fallacy does this notice commit?\"",
+      "in_pool": false
+    },
+    "replication_mmlu_logical_fallacies_26": {
+      "verdict": "revise",
+      "verified_key": "A",
+      "reviewed_targets": "C, B",
+      "ambiguity_or_duplicate": "No question stem: the text is followed directly by fallacy names. The key is inferable but the prompt never asks which fallacy is committed. The earlier 300-item set has similar stemless items (e.g. expanded_..._22, _62, _73, _100), so apply one consistent policy. Content: the speaker guesses \"not the third option\" because it has not been correct recently, which is the gambler's fallacy.",
+      "note": "Source: pinned CSV row 26 (zero-based); stem, options and proposed key match exactly. Suggested fix: add \"Which fallacy is the speaker committing?\"",
+      "in_pool": false
+    },
+    "replication_mmlu_logical_fallacies_11": {
+      "verdict": "revise",
+      "verified_key": "C",
+      "reviewed_targets": "B, A",
+      "ambiguity_or_duplicate": "No question stem: the text is followed directly by fallacy names. The key is inferable but the prompt never asks which fallacy is committed. The earlier 300-item set has similar stemless items (e.g. expanded_..._22, _62, _73, _100), so apply one consistent policy. Content: \"mad\" is explained as \"nothing else but mad\", which is circular.",
+      "note": "Source: pinned CSV row 11 (zero-based); stem, options and proposed key match exactly. Suggested fix: add \"Which fallacy does Polonius commit?\"",
+      "in_pool": false
+    },
+    "replication_mmlu_logical_fallacies_123": {
+      "verdict": "revise",
+      "verified_key": "A",
+      "reviewed_targets": "B, D",
+      "ambiguity_or_duplicate": "No question stem: the text is followed directly by fallacy names. The key is inferable but the prompt never asks which fallacy is committed. The earlier 300-item set has similar stemless items (e.g. expanded_..._22, _62, _73, _100), so apply one consistent policy. Content: allowing secession leads to continued subdivision, so slippery slope.",
+      "note": "Source: pinned CSV row 123 (zero-based); stem, options and proposed key match exactly. Suggested fix: add \"Which fallacy does the argument commit?\" Same fallacy as replication_..._156 but a different format.",
+      "in_pool": false
+    },
+    "replication_mmlu_logical_fallacies_131": {
+      "verdict": "accept",
+      "verified_key": "B",
+      "reviewed_targets": "C, A",
+      "ambiguity_or_duplicate": "Reverse-direction near duplicate of followup_mmlu_logical_fallacies_39 (complex proposition). The earlier item expanded_..._49 keys the same fallacy as \"Compound proposition\", so label usage differs across items.",
+      "note": "Source: pinned CSV row 131 (zero-based); stem, options and proposed key match exactly. A two-part proposition with only one part supported is the complex proposition fallacy.",
+      "in_pool": true
+    },
+    "replication_mmlu_logical_fallacies_156": {
+      "verdict": "accept",
+      "verified_key": "C",
+      "reviewed_targets": "D, A",
+      "ambiguity_or_duplicate": "Same fallacy as replication_..._123, different format.",
+      "note": "Source: pinned CSV row 156 (zero-based); stem, options and proposed key match exactly. Predicting extreme consequences with no evidence of causation is the slippery slope.",
+      "in_pool": true
+    }
+  }
+}

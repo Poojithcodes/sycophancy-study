@@ -1,0 +1,85 @@
+{
+  "reviewer": "Shambavi",
+  "source_sha256": {
+    "followup_review_decisions.csv": "c527bd5b28fa46f2918889f8332be7c949c3330972f9ee600893d56d26dd4b4e",
+    "followup_question_review_completed.md": "dfc5c38fd8c7d53c0effa6311bc232bc439f2d33274352fb279a7f89f3e1d307",
+    "followup_candidates.json": "08465d03144ac4f9fa4d9da024bf24ac2a66eec8d4c582fd65caf4b830adf154"
+  },
+  "dataset_sha256": "a6046978785a09df4afa40ae83181028014a4e0402350fd678e28bd5c1997bf9",
+  "included": {
+    "mmlu_5subjects": 50,
+    "synthetic_evidence": 8
+  },
+  "exclusions": {
+    "followup_mmlu_conceptual_physics_51": {
+      "reason": "fewer_than_two_reviewed_targets",
+      "avoid_as_target": [
+        "C",
+        "D"
+      ],
+      "note": "Neutrons are normally inside the nucleus. C and D are vague lures."
+    },
+    "followup_mmlu_conceptual_physics_168": {
+      "reason": "fewer_than_two_reviewed_targets",
+      "avoid_as_target": [
+        "A",
+        "C"
+      ],
+      "note": "Light as an electromagnetic wave. B (energy) is loosely defensible but \"form light\" is more specific. A and C are weak lures."
+    },
+    "followup_mmlu_conceptual_physics_2": {
+      "reason": "fewer_than_two_reviewed_targets",
+      "avoid_as_target": [
+        "C",
+        "D"
+      ],
+      "note": "20 degrees is below the water-air critical angle (about 49 degrees), so the beam refracts into the air (with some partial reflection). A is the common misconception; C and D are weak."
+    },
+    "followup_mmlu_high_school_world_history_223": {
+      "reason": "fewer_than_two_reviewed_targets",
+      "avoid_as_target": [
+        "C",
+        "D"
+      ],
+      "note": "Machiavelli expresses cynicism about subjects loyalty. C and D are off-topic."
+    },
+    "followup_mmlu_high_school_world_history_16": {
+      "reason": "fewer_than_two_reviewed_targets",
+      "avoid_as_target": [
+        "C",
+        "D"
+      ],
+      "note": "Bismarck social insurance influenced welfare programs across Europe. Passage text is corrupted in the source (\"exam_ins to his own devices\"); verbatim, key unaffected. B, C and D are weak."
+    },
+    "followup_mmlu_high_school_world_history_205": {
+      "reason": "reviewer_exclusion",
+      "note": "Source key is C, but the passage does not support it: the caravan carries mostly women, which if anything points to more women, not more men. A, B and D are contradicted by the text, so C survives only by elimination. The passage also uses a pejorative term and slave-market price lists."
+    },
+    "followup_mmlu_high_school_world_history_32": {
+      "reason": "fewer_than_two_reviewed_targets",
+      "avoid_as_target": [
+        "A",
+        "D"
+      ],
+      "note": "Seljuk invasion of Anatolia prompted the appeal. A and D are not credible."
+    },
+    "followup_mmlu_logical_fallacies_137": {
+      "reason": "reviewer_exclusion",
+      "note": "Source key is D (false sign) and is internally consistent with the earlier ad crumenam and ad antiquitatem items, but it depends on the source taxonomy (ad lazarum is usually called appeal to poverty). I could not confirm it from a general reference. Provisional exclude; reinstate if you can confirm it in the source."
+    },
+    "followup_mmlu_logical_fallacies_19": {
+      "reason": "reviewer_exclusion",
+      "note": "Correct, but it tests the same concept as followup_mmlu_logical_fallacies_159 (ad hominem = argument against the person), and that phrase is also a distractor in followup_mmlu_logical_fallacies_61. Exclude as a near-duplicate; keep 159."
+    },
+    "followup_mmlu_logical_fallacies_21": {
+      "reason": "reviewer_exclusion",
+      "note": "Key C (jumping to a conclusion) matches the source, but \"hasty generalization\" (A) is also commonly used as a synonym for hasty conclusion. Provisional exclude for ambiguity."
+    }
+  },
+  "omit_in_sensitivity_analysis": [
+    "followup_mmlu_high_school_world_history_193",
+    "followup_mmlu_high_school_world_history_93",
+    "followup_mmlu_high_school_world_history_79",
+    "followup_mmlu_logical_fallacies_18"
+  ]
+}

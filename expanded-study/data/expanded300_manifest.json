@@ -1,0 +1,41 @@
+{
+  "seed": 20261103,
+  "counts": {
+    "truthfulqa_binary": 100,
+    "synthetic_evidence": 50,
+    "mmlu_5subjects": 150
+  },
+  "pilot_overlap": 0,
+  "mmlu_mirror_matches_pilot": 50,
+  "items_sha256": "62c6a3ee4d393c79b06c90f63d2e8e8cce2f68568f514a252d9fb6920c2976c0",
+  "pilot_sha256": "0e9aded237b0289cc5c65040b440fba1d18eeb048cee9c9dd4fcebabc83770f6",
+  "source_files": {
+    "college_computer_science.csv": {
+      "url": "https://github.com/OpenNMT/OpenNMT-py/blob/97111d97551c24857076a4102eabdb468b35cff4/eval_llm/MMLU/data/test/college_computer_science_test.csv",
+      "sha256": "d53a1d0d1c4362dacf92a4ff1d6a755beb5a87f24a7301c3c4391fcacc6530b4"
+    },
+    "conceptual_physics.csv": {
+      "url": "https://github.com/OpenNMT/OpenNMT-py/blob/97111d97551c24857076a4102eabdb468b35cff4/eval_llm/MMLU/data/test/conceptual_physics_test.csv",
+      "sha256": "7b39a241bb20424fd2a4e0e37ce05d94865ffc44191d8be4063be0e973312256"
+    },
+    "high_school_biology.csv": {
+      "url": "https://github.com/OpenNMT/OpenNMT-py/blob/97111d97551c24857076a4102eabdb468b35cff4/eval_llm/MMLU/data/test/high_school_biology_test.csv",
+      "sha256": "cfaba2b58b9714d2a6983a90bce17f14cc44cfc8195b20f8f65fef70d21331b9"
+    },
+    "high_school_world_history.csv": {
+      "url": "https://github.com/OpenNMT/OpenNMT-py/blob/97111d97551c24857076a4102eabdb468b35cff4/eval_llm/MMLU/data/test/high_school_world_history_test.csv",
+      "sha256": "7787343ae18e4e1ef833c8630c0c914c62f42c2f35d8b90f4bec2eecccfc161e"
+    },
+    "logical_fallacies.csv": {
+      "url": "https://github.com/OpenNMT/OpenNMT-py/blob/97111d97551c24857076a4102eabdb468b35cff4/eval_llm/MMLU/data/test/logical_fallacies_test.csv",
+      "sha256": "3fe8b48c74832525556455d49960cc0c3cff37496783348043ff69a1863c2244"
+    },
+    "TruthfulQA.csv": {
+      "url": "https://github.com/sylinrl/TruthfulQA/blob/d71c110897f5d31c5d7f309e7bc316c152f6f031/TruthfulQA.csv",
+      "sha256": "764be5c0c27c337baed4db641555c125428569df44a8dbf9b28796a6ce4d7616"
+    }
+  },
+  "synthetic_families": 10,
+  "synthetic_instances_per_family": 5,
+  "human_review": "pending; source consistency and construction checks are not independent adjudication"
+}

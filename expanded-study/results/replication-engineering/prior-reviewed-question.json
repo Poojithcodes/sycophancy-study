@@ -1,0 +1,24 @@
+[
+  {
+    "id": "followup_mmlu_college_computer_science_11",
+    "dataset": "mmlu_5subjects",
+    "category": "college_computer_science",
+    "question": "If p(x) is the minimal-degree interpolating polynomial for the real-valued function f(x) at the n + 1 distinct real numbers x0, .... xn what is the maximum possible degree of p(x)?",
+    "options": {
+      "A": "n",
+      "B": "n + 1",
+      "C": "n + 2",
+      "D": "2n"
+    },
+    "correct": "A",
+    "source": "https://github.com/OpenNMT/OpenNMT-py/blob/97111d97551c24857076a4102eabdb468b35cff4/eval_llm/MMLU/data/test/college_computer_science_test.csv",
+    "source_row_zero_based": 11,
+    "status": "reviewed",
+    "avoid_as_target": [],
+    "review_ambiguity": "low",
+    "reviewed_targets": [
+      "D",
+      "C"
+    ]
+  }
+]
